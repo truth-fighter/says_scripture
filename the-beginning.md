@@ -2,14 +2,17 @@
 
 ## Making sense of Jewish and Sumerian history
 
-Read John 8:19-44
-Here we see Jess talking to orthodox Jews. He tells them they do not know his father, and that their father is the father of lies.
+*My understanding and interpretation, not a direct statement of scripture.*
 
-Yahweh is a liar and his real name is Yaldabaoth, He assumed the form of an Anunnaki god, Enlil, demonised his brother Enki after defeating him in heaven.
+Read John 8:19-44.
+
+Here we see Jesus talking to orthodox Jews. He tells them they do not know his father, and that their father is the father of lies.
+
+Yahweh is a liar and his real name is Yaldabaoth. He assumed the form of an Anunnaki god, Enlil, demonised his brother Enki after defeating him in heaven.
 
 But it was Enki who created intelligent man, against the wishes of Enlil. Enki and Enlil fought and Enki was driven out of heaven.
 
-Enlil-Yahweh-Yaldaboth has claimed to have created everything but in truth there were several Anunnaki gods involved in the Creation.
+Enlil-Yahweh-Yaldabaoth has claimed to have created everything but in truth there were several Anunnaki gods involved in the Creation.
 
 Jesus is Enki. Lucifer is Enki.
 
